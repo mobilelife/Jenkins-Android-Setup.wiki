@@ -1,0 +1,9 @@
+#Xamarin Setup
+
+
+## Required plugins
+> Note! Those plugins were specified in [this guide](https://developer.xamarin.com/guides/cross-platform/ci/jenkins_walkthrough/) , and it might ommit key plugins due to installing it through [Jenkins.APP](https://github.com/stisti/jenkins-app). The android setup requires the git and gradle plugins but this doesn't?
+
+* Jenkins MSBuild Plugin – This plugin makes it possible to build Visual Studio and Visual Studio for Mac solutions (.sln) and projects (.csproj).
+* Environment Injector Plugin – This is an optional but useful plugin that makes it possible to set environment variables at the job and build level. It also offers extra protection for variables such as the passwords used to code sign the application. It is sometimes abbreviated as the EnvInject Plugin .
+* Team Foundation Server Plugin – This is an optional plugin that is only required if you are using Team Foundation Server or Team Foundation Services for source code control.
