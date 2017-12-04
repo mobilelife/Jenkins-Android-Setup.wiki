@@ -1,5 +1,6 @@
 # Xamarin Setup
 
+> General note: Follow https://developer.xamarin.com/guides/cross-platform/ci/jenkins_walkthrough/ , it is much more in depth and covers all info here + settings for each plugin, how to install jenkins, Jenkins.APP.
 
 ## Required plugins
 > Note! Those plugins were specified in [this guide](https://developer.xamarin.com/guides/cross-platform/ci/jenkins_walkthrough/#Installing_Plugins) , and it might ommit key plugins due to installing it through [Jenkins.APP](https://github.com/stisti/jenkins-app). The android setup requires the git and gradle plugins but this doesn't?
