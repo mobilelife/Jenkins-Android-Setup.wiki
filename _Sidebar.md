@@ -7,5 +7,4 @@ Wiki for setting up Jenkins and research found
   * [Xamarin](Setup-Xamarin)
 * Research
   * [Intro](Research-Intro)
-  * [Playing Field 2017](Playing-Field-2017)
   * [Sources](Research-Sources)
